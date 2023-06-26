@@ -11,7 +11,7 @@
 
 * [Backend API Documentation](https://github.com/Tristanleif1/TristansAirBnB/wiki/Backend-API-Documentation)
 * [Database Schema](https://github.com/Tristanleif1/TristansAirBnB/wiki/Database-Schema)
-* 
+* [Front End Routes](https://github.com/Tristanleif1/TristansAirBnB/wiki/Front-End-Routes)
 
 
    
