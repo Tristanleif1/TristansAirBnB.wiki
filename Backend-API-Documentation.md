@@ -1,6 +1,8 @@
 # `Tristan's AirBnB API Documentation`
 
-https://tristans-airbnb.onrender.com
+To check out the live, deployed version of this API, go to https://tristans-airbnb.onrender.com
+
+All routes prefaced with /api
 
 ## USER AUTHENTICATION/AUTHORIZATION
 
