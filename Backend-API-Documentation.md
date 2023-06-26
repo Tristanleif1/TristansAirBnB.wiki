@@ -1,12 +1,4 @@
-# `Tristan's AirBnB`
-
-## Database Schema Design
-
-`<insert database schema design here>` ![Database Schema](./AirBNB-Schema-UPDATED-AGAIN.GIF)
-
-<!-- ![Database Schema](/FILENAME) -->
-
-## API Documentation
+# `Tristan's AirBnB API Documentation`
 
 https://tristans-airbnb.onrender.com
 
